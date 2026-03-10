@@ -1,0 +1,16 @@
+# 忽略所有 checkpoint 資料夾 (包含 optimizer.pt 和 adapter_model.safetensors)
+**/checkpoint-*/
+
+# 忽略所有權重檔案格式
+*.safetensors
+*.pt
+*.bin
+*.pth
+
+# 忽略 Python 快取與虛擬環境
+__pycache__/
+*.pyc
+GenSC310_env/
+
+# 忽略資料集資料夾 (如果您只想保留程式碼)
+dataset/
